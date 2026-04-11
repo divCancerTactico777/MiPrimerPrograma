@@ -3,11 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package org.christiangarcia.main;
-import org.christiangarcia.view.ViewMenuPrincipal;
-/**
- *
- * @author informatica
- */
+// import org.christiangarcia.view.ViewMenuPrincipal;
+//**
+// *
+ //* @author informatica
+ //*/
 public class Main {
     public static void main(String[] args) {
 
@@ -15,6 +15,16 @@ public class Main {
         
         System.out.println("MiPrimerPrograma");
         menu.mostrarMenu();
+    }
+
+    private static class ViewMenuPrincipal {
+
+        public ViewMenuPrincipal() {
+        }
+
+        private void mostrarMenu() {
+            throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        }
     }
     
 }
