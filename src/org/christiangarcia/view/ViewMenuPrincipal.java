@@ -10,6 +10,7 @@ import org.christiangarcia.controller.ControllerMatematica;
  *
  * @author informatica
  */
+@SuppressWarnings("empty-statement")
 public class ViewMenuPrincipal {
     //global
     int opcionMenu = 0;
@@ -25,17 +26,13 @@ public class ViewMenuPrincipal {
             System.out.println("4. salir del sistema");
             opcionMenu = Integer.parseInt(leer.nextLine());
          
-              catch (NumberFormatException e) {
-                System.out.println("Error: Por favor, ingrese un número válido.");
-            }
-        } while (opcionMenu != 4);
-    }
-        } 
+                  }      } while (opcionMenu != 4);
+    } 
+      
        
-    
  
 
-     public void mostrarMenuMatematica() {
+public void mostrarMenuMatematica() {
         int opcionMatematica = 0;
         
         do {
@@ -51,9 +48,8 @@ public class ViewMenuPrincipal {
             System.out.println("9. Potencia al Cubo");
             System.out.println("0. Regresar al menú principal");
             System.out.print("Elija una opción: ");
-        }
-          
-          while (opcionMatematica != 0);
-      /*}*/
+}       
+ 
+ /*}*/
          
  
