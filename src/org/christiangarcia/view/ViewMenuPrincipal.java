@@ -5,6 +5,7 @@
 package org.christiangarcia.view;
 
 import java.util.Scanner;
+import org.christiangarcia.controller.ControllerMatematica;
 /**
  *
  * @author informatica
@@ -23,11 +24,36 @@ public class ViewMenuPrincipal {
             System.out.println("3. Opciones lógicas");
             System.out.println("4. salir del sistema");
             opcionMenu = Integer.parseInt(leer.nextLine());
-            
-        }
+         
+              catch (NumberFormatException e) {
+                System.out.println("Error: Por favor, ingrese un número válido.");
+            }
+        } while (opcionMenu != 4);
     }
+        } 
+       
+    
+ 
 
-    public void mostrarMenuMatematica(){
-        System.out.println("Menu de operaciones matemáticas");
-    }
-}
+     public void mostrarMenuMatematica() {
+        int opcionMatematica = 0;
+        
+        do {
+            System.out.println("MENÚ DE OPERACIONES MATEMÁTICAS");
+            System.out.println("1. Calcular salario");
+            System.out.println("2. Área de un Triángulo");
+            System.out.println("3. Promedio Académico");
+            System.out.println("4. Convertidor de Temperatura");
+            System.out.println("5. Volumen de un Cilindro");
+            System.out.println("6. Hipotenusa");
+            System.out.println("7. Días a Minutos");
+            System.out.println("8. Resto de División");
+            System.out.println("9. Potencia al Cubo");
+            System.out.println("0. Regresar al menú principal");
+            System.out.print("Elija una opción: ");
+        }
+          
+          while (opcionMatematica != 0);
+      /*}*/
+         
+ 
