@@ -16,7 +16,7 @@ import java.util.Scanner
 @SuppressWarnings("empty-statement")
 public class ViewMenuPrincipal {
     //global
-    int opcionMenu = 0;
+    int opcionMenu = 0;  
     Scanner leer = new Scanner(System.in);
      private final ControllerMatematica matematica = new ControllerMatematica();
      private final ControllerLogica logica = new ControllerLogica();
@@ -62,6 +62,7 @@ public class ViewMenuPrincipal {
    do { public void mostrarMenuTexto() {
         int opcionTexto= 0;
         Scanner sc = new Scanner(System.in);
+   }
         do {
             System.out.println("MENÚ DE TEXTO");
             System.out.println("11. Concatenador de Nombre");
@@ -77,9 +78,11 @@ public class ViewMenuPrincipal {
             System.out.print("Elija una opción: ");
                     }   while (opcionTexto != 0);  
      // MenuLogico
-  do { public void mostrarMenuLogico() {
+  
+     do { public void mostrarMenuLogico() {
         int opcionLogico= 0;
         Scanner sc = new Scanner(System.in);
+     }
         do {
             System.out.println("MENÚ DE LOGICO");
             System.out.println("21. Verificador de Edad");
