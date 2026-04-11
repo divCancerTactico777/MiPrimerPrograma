@@ -18,6 +18,9 @@ public class ViewMenuPrincipal {
     //global
     int opcionMenu = 0;
     Scanner leer = new Scanner(System.in);
+     private final ControllerMatematica matematica = new ControllerMatematica();
+     private final ControllerLogica logica = new ControllerLogica();
+     private final ControllerTexto texto = new ControllerTexto();
     
     public void mostrarMenu(){
             
@@ -34,7 +37,7 @@ public class ViewMenuPrincipal {
       
        
  
-          
+          //MenuMatematica
         do { public void mostrarMenuMatematica() {
         int opcionMatematica = 0;
          Scanner sc = new Scanner(System.in);
@@ -55,22 +58,39 @@ public class ViewMenuPrincipal {
                     }   
                    while (opcionMatematicas != 0);
  /*}*/
-         
+         // MenuTexto
    do { public void mostrarMenuTexto() {
         int opcionTexto= 0;
         Scanner sc = new Scanner(System.in);
         do {
             System.out.println("MENÚ DE TEXTO");
-            System.out.println("1. Concatenador de Nombre");
-            System.out.println("2. Contador de Longitud");
-            System.out.println("3. Inversor de Texto");
-            System.out.println("4. Detector de Vocales");
-            System.out.println("5. Extractor de Iniciales");
-            System.out.println("6. Normalizador a Mayúsculas");
-            System.out.println("7. Conversor Binario");
-            System.out.println("8. Repetidor de Palabras");
-            System.out.println("9. Validador de Password");
-            System.out.println("0. Generador de Email");
+            System.out.println("11. Concatenador de Nombre");
+            System.out.println("12. Contador de Longitud");
+            System.out.println("13. Inversor de Texto");
+            System.out.println("14. Detector de Vocales");
+            System.out.println("15. Extractor de Iniciales");
+            System.out.println("16. Normalizador a Mayúsculas");
+            System.out.println("17. Conversor Binario");
+            System.out.println("18. Repetidor de Palabras");
+            System.out.println("19. Validador de Password");
+            System.out.println("20. Generador de Email");
             System.out.print("Elija una opción: ");
-                    }   
-                while (opcionTexto != 0);  
+                    }   while (opcionTexto != 0);  
+     // MenuLogico
+  do { public void mostrarMenuLogico() {
+        int opcionLogico= 0;
+        Scanner sc = new Scanner(System.in);
+        do {
+            System.out.println("MENÚ DE LOGICO");
+            System.out.println("21. Verificador de Edad");
+            System.out.println("22. Número Par");
+            System.out.println("23. Semáforo");
+            System.out.println("24. Rango Numérico");
+            System.out.println("25. Login Simple");
+            System.out.println("26. Mayor de Dos");
+            System.out.println("27. Año Bisiesto");
+            System.out.println("28. Aprobado/Reprobado");
+            System.out.println("29. Validador de Triángulo");
+            System.out.println("30. Comparador de Cadenas");
+            System.out.print("Elija una opción: ");
+                    }   while (opcionLogico != 0);  
